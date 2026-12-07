@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header id="top">
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="themeBtn" type="button">Dark Mode</button>
+    </header>
+    <main>
+        <section id="home">
+            <h2 id="greeting">Welcome!</h2>
+            <h1>P INDUMATHI</h1>
+            <p>I am an enthusiastic student studying BTech 2nd year.</p>
+            <img src="images/Profile_photo.jpeg"
+                 alt="My profile photograph"
+                 width="200">
+        </section>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am a student interested in creating new things.
+            </p>
+            <h3>My Interests</h3>
+            <ul>
+                <li>Web Development</li>
+                <li>Doing new things</li>
+                <li>Reading Books</li>
+                <li>Classical Dancing</li>
+            </ul>
+            <h3>My Goals</h3>
+            <ol>
+                <li>SOFTWARE ENGINEERING</li>
+                <li>WEB DEVELOPMENT</li>
+                <li>CLASSICAL DANCER</li>
+            </ol>
+        </section>
+        <section id="education">
+            <h2>My Education</h2>
+            <table>
+                <caption>Education Details</caption>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.Tech</td>
+                        <td>RGUKT-NUZVID</td>
+                        <td>2025-2029</td>
+                    </tr>
+                    <tr>
+                        <td>Intermediate</td>
+                        <td>RGUKT-NUZVID</td>
+                        <td>2023-2025</td>
+                    </tr>
+                    <tr>
+                        <td>SSC</td>
+                        <td>AP MODEL SCHOOL</td>
+                        <td>2018-2023</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="skills">
+        <h2>My Skills</h2>
+        <ul id="skillsList">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+        </ul>
+        </section>
+        <section id="projects">
+        <h2>My Projects</h2>
+        <div id="projectsList" class="projects">
+            <article class="project-card">
+                <h3>Animal Rescue and Injury Reporting System</h3>
+                <p>
+                    A project developed to help injured animals by connecting
+                    people with nearby animal rescue NGOs.
+                </p>
+                <p>
+                    Users can upload animal photos, provide injury details,
+                    and share their location. Nearby NGOs can respond to
+                    emergencies and update the rescue status.
+                </p>
+                <h4>Technologies Used:</h4>
+                <p>Java, File Handling, GUI</p>
+            </article>
+        </div>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contactForm">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <label for="msg">Your Message</label>
+                <textarea id="msg" name="msg" rows="5"
+                          placeholder="Write your message" required></textarea>
+                <button type="submit">Send Message</button>
+                <p id="formMsg"></p>
+            </form>
+            <p>
+                <a href="mailto:your-email@example.com">Send Email</a>
+            </p>
+            <p>
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>Copyright &copy; <span id="year"></span> My Portfolio</p>
+        <a href="#top">Back to Top</a>
+    </footer>
+    <button id="backToTop" type="button">GO TO TOP</button>
+</body>
+</html>
