@@ -20,7 +20,9 @@ themeBtn.addEventListener("click", function () {
     } else {
         themeBtn.textContent = "Dark Mode";
     }
+
 });
+
 const skills = [
     "C PROGRAMMING"
 ];
@@ -29,61 +31,64 @@ skills.forEach(function (skill) {
     const li = document.createElement("li");
     li.textContent = skill;
     skillsList.appendChild(li);
-});
-const projects = [
-    {
-        title: "Animal Rescue and Injury Reporting System",
-        description: "A project developed to help injured animals by connecting people with nearby animal rescue NGOs. Users can upload animal photos, provide injury details, share their location, and track rescue status,",
-        technologies: "Java, File Handling, GUI"
-    }
-];
-const projectsList = document.getElementById("projectsList");
-projects.forEach(function (project) {
-    const article = document.createElement("article");
-    article.className = "project-card";
-    const title = document.createElement("h3");
-    title.textContent = project.title;
-    const description = document.createElement("p");
-    description.textContent = project.description;
-    const tech = document.createElement("p");
-    tech.textContent = "Technologies Used: " + project.technologies;
-    article.appendChild(title);
-    article.appendChild(description);
-    article.appendChild(tech);
-    projectsList.appendChild(article);
+
 });
 const contactForm = document.getElementById("contactForm");
 const formMsg = document.getElementById("formMsg");
 contactForm.addEventListener("submit", function (event) {
+
     event.preventDefault();
+
     const name = document.getElementById("name").value.trim();
+
     const email = document.getElementById("email").value.trim();
+
     const message = document.getElementById("msg").value.trim();
+
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
     if (name.length < 3) {
+
         formMsg.textContent = "Name must have at least 3 characters.";
+
     } else if (!emailPattern.test(email)) {
+
         formMsg.textContent = "Please enter a valid email address.";
+
     } else if (message.length < 10) {
+
         formMsg.textContent = "Message must have at least 10 characters.";
+
     } else {
+
         formMsg.textContent =
             "Thank you, " + name + "! Your message is ready to send.";
+
         contactForm.reset();
+
     }
+
 });
 const backToTop = document.getElementById("backToTop");
+
 window.addEventListener("scroll", function () {
+
     if (window.scrollY > 300) {
+
         backToTop.style.display = "block";
+
     } else {
+
         backToTop.style.display = "none";
+
     }
+
 });
 backToTop.addEventListener("click", function () {
     window.scrollTo({
         top: 0,
         behavior: "smooth"
+
     });
 });
 alert("Welcome to my Personal Portfolio!");
